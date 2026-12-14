@@ -40,7 +40,8 @@
     },
     "deepmerge-ts@>=7.0.0 <8.0.0": "8.0.2",
     "dompurify": "3.5.1",
-    "handlebars@>=4.7.0 <4.7.10": "4.7.10"
+    "handlebars@>=4.7.0 <4.7.10": "4.7.10",
+    "minimatch@>=7.0.0 <11.0.13": "11.0.13"
   },
   "dependencies": {
     "openworkflow": "^0.8.1"
