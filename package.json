@@ -35,8 +35,11 @@
     "worker": "npm run openworkflow worker start"
   },
   "overrides": {
+    "@tanstack/devtools-event-bus": {
+      "ws": "8.23.2"
+    },
     "deepmerge-ts@>=7.0.0 <8.0.0": "8.0.2",
-    "dompurify": "3.4.17",
+    "dompurify": "3.5.1",
     "handlebars@>=4.7.0 <4.7.10": "4.7.10"
   },
   "dependencies": {
