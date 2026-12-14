@@ -5,7 +5,7 @@ import { build } from "vite";
 import { expect, it } from "vitest";
 
 it("bundles the patched sanitizer instead of Monaco's embedded copy", async () => {
-  expect(DOMPurify.version).toBe("3.4.17");
+  expect(DOMPurify.version).toBe("3.5.1");
   const require = createRequire(import.meta.url);
   const result = await build({
     configFile: false,
